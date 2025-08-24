@@ -1,0 +1,32 @@
+Employee
+1) Update profile
+2) Create user (HR)
+3) Request leave
+4) Create goals
+5) Timesheet fill
+6) Approve leave requests(Manager)
+7) Review performance (Manager)
+8) Approve timesheets (Manager)
+9) Create Vacancy (HR)
+10) Review Applications (HR)
+11) Update Applications (HR)
+
+Attendance
+1) Request leave
+2) Send for approval
+3) Update request
+
+Timesheet
+1) Timesheet fill
+2) Send for approval
+3) Update request
+
+Performance management
+1) Create goals
+2) Send for review
+3) Manager review
+
+Recruitment
+1) Open vacancy
+2) Apply for vacancy
+3) Update applicant
