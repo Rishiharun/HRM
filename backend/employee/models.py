@@ -10,6 +10,7 @@ class Employee(models.Model):
     lastname = models.CharField(null=False, max_length=500)
     workemail = models.EmailField(null=True, blank=True)
     personalemail = models.EmailField(null=True, blank=True)
+    manageremail = models.EmailField(null=False)
     DOB = models.DateField(null=True, blank=True)
     department = models.CharField(null=True, blank=True, max_length=100)
     designation = models.CharField(null=False)
@@ -266,4 +267,5 @@ class Applicant(models.Model):
         db_table = 'Applications'
 
     def __str__(self):
+
         return f"{self.user.get_full_name()} - {self.vacancy.title} ({self.status})"
